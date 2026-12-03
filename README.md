@@ -4,7 +4,7 @@
 
 **Разработка B2B-инструментов для парсинга клиентских баз и безопасных рассылок (Windows)**
 
-[![Скачать v3.0.0](https://img.shields.io/badge/Скачать_B2B_LeadGen_Pro-v3.0.0-10b981?style=for-the-badge)](https://github.com/desmosdesmos/leadgen-pro-releases)
+[![Скачать v3.0.1](https://img.shields.io/badge/Скачать_B2B_LeadGen_Pro-v3.0.1-10b981?style=for-the-badge)](https://github.com/desmosdesmos/leadgen-pro-releases)
 [![Telegram Bot](https://img.shields.io/badge/Тест_30_мин_в_боте-@lidgenadminka__bot-2563eb?style=for-the-badge)](https://t.me/lidgenadminka_bot)
 [![Поддержка](https://img.shields.io/badge/Поддержка-@managerdeploy-0f172a?style=for-the-badge)](https://t.me/managerdeploy)
 
